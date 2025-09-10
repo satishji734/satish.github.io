@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Satish Prediction</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      text-align: center;
+      background: linear-gradient(to right, #000000, #1a1a1a);
+      color: white;
+    }
+    .profile {
+      margin-top: 60px;
+    }
+    .profile img {
+      width: 140px;
+      height: 140px;
+      border-radius: 50%;
+      border: 4px solid gold;
+    }
+    h1 {
+      font-size: 28px;
+      margin: 15px 0;
+    }
+    p {
+      font-size: 18px;
+    }
+    .btn {
+      display: inline-block;
+      margin: 20px;
+      padding: 15px 30px;
+      border-radius: 12px;
+      font-size: 18px;
+      font-weight: bold;
+      text-decoration: none;
+      transition: 0.3s;
+    }
+    .yellow-btn {
+      background: gold;
+      color: black;
+    }
+    .yellow-btn:hover {
+      background: #ffcc00;
+    }
+    .red-btn {
+      background: red;
+      color: white;
+    }
+    .red-btn:hover {
+      background: darkred;
+    }
+  </style>
+</head>
+<body>
+  <div class="profile">
+    <img src="https://https://t.me/+3oxkErBOcoE2Nzhl/140" alt="Profile">
+    <h1>Satish Prediction</h1>
+    <p>😍 Khelo Cricket Ab Hamare Sath 😍</p>
+    <p>🎯 Toss + Match + Session Prediction 🔥</p>
+
+    <a href="https://t.me/https://t.me/+3oxkErBOcoE2Nzhl" class="btn yellow-btn">SUBSCRIBE Satish Prediction CHANNEL</a>
+    <p>✅ 2024 IPL 60/58 Pass ✅</p>
+    <p>💰 Mauka Hai Lakho Kamane Ka 💰</p>
+    <a href="https://t.me/+3oxkErBOcoE2Nzhl" class="btn red-btn">JOIN FREE TELEGRAM CHANNEL</a>
+  </div>
+</body>
+</html>
